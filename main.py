@@ -22,7 +22,7 @@ def solve(R, C, seg):
     ta, tb = t[0::2], t[1::2]
     A, B = int(ta, 2), int(tb, 2)
     la, lb = len(ta), len(tb)
-    L = la if la > lb else lb
+    L = max(la, lb)
     A <<= L - la
     B <<= L - lb
     m = (W - 1) // 2
